@@ -17,29 +17,53 @@ public class MascotaDao implements IMascotaDao {
     public Mascota guardar(Mascota mascota) {
         EntityTransaction transaccion = entityManager.getTransaction();
         transaccion.begin();
-        entityManager.persist(mascota);
-        transaccion.commit();
-        return mascota;
+        try {
+            entityManager.persist(mascota);
+            transaccion.commit();
+            return mascota;
+        } catch (RuntimeException e) {
+            if (transaccion.isActive()) {
+                transaccion.rollback();
+            }
+            entityManager.clear();
+            throw e;
+        }
     }
 
     @Override
     public Mascota actualizar(Mascota mascota) {
         EntityTransaction transaccion = entityManager.getTransaction();
         transaccion.begin();
-        Mascota mascotaActualizada = entityManager.merge(mascota);
-        transaccion.commit();
-        return mascotaActualizada;
+        try {
+            Mascota mascotaActualizada = entityManager.merge(mascota);
+            transaccion.commit();
+            return mascotaActualizada;
+        } catch (RuntimeException e) {
+            if (transaccion.isActive()) {
+                transaccion.rollback();
+            }
+            entityManager.clear();
+            throw e;
+        }
     }
 
     @Override
     public void eliminar(int id) {
         EntityTransaction transaccion = entityManager.getTransaction();
         transaccion.begin();
-        Mascota mascota = entityManager.find(Mascota.class, id);
-        if (mascota != null) {
-            entityManager.remove(mascota);
+        try {
+            Mascota mascota = entityManager.find(Mascota.class, id);
+            if (mascota != null) {
+                entityManager.remove(mascota);
+            }
+            transaccion.commit();
+        } catch (RuntimeException e) {
+            if (transaccion.isActive()) {
+                transaccion.rollback();
+            }
+            entityManager.clear();
+            throw e;
         }
-        transaccion.commit();
     }
 
     @Override

@@ -25,29 +25,53 @@ public class CartillaDao implements ICartillaDao{
     public Cartilla guardar(Cartilla cartilla) {
         EntityTransaction transaccion = entityManager.getTransaction();
         transaccion.begin();
-        entityManager.persist(cartilla);
-        transaccion.commit();
-        return cartilla;
+        try {
+            entityManager.persist(cartilla);
+            transaccion.commit();
+            return cartilla;
+        } catch (RuntimeException e) {
+            if (transaccion.isActive()) {
+                transaccion.rollback();
+            }
+            entityManager.clear();
+            throw e;
+        }
     }
 
     @Override
     public Cartilla actualizar(Cartilla cartilla) {
         EntityTransaction transaccion = entityManager.getTransaction();
         transaccion.begin();
-        Cartilla cartillaActualizada = entityManager.merge(cartilla);
-        transaccion.commit();
-        return cartillaActualizada;
+        try {
+            Cartilla cartillaActualizada = entityManager.merge(cartilla);
+            transaccion.commit();
+            return cartillaActualizada;
+        } catch (RuntimeException e) {
+            if (transaccion.isActive()) {
+                transaccion.rollback();
+            }
+            entityManager.clear();
+            throw e;
+        }
     }
 
     @Override
     public void eliminar(int id) {
         EntityTransaction transaccion = entityManager.getTransaction();
         transaccion.begin();
-        Cartilla cartilla = entityManager.find(Cartilla.class, id);
-        if (cartilla != null ){
-            entityManager.remove(cartilla);
+        try {
+            Cartilla cartilla = entityManager.find(Cartilla.class, id);
+            if (cartilla != null ){
+                entityManager.remove(cartilla);
+            }
+            transaccion.commit();
+        } catch (RuntimeException e) {
+            if (transaccion.isActive()) {
+                transaccion.rollback();
+            }
+            entityManager.clear();
+            throw e;
         }
-        transaccion.commit();
     }
 
     @Override
