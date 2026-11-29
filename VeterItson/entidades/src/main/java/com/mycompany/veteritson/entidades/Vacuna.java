@@ -6,8 +6,11 @@ import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
-import java.time.LocalDate;
 
+/**
+ * Vacuna del catálogo del almacén: lo que la clínica tiene disponible para aplicar.
+ * Cada vez que se aplica una (ver {@link Aplicacion}) se descuenta una existencia.
+ */
 @Entity
 @Table(name = "vacuna")
 public class Vacuna {
@@ -17,31 +20,35 @@ public class Vacuna {
     @Column(name = "idVacuna")
     private int idVacuna;
 
-    @Column(name = "idCartilla")
-    private int idCartilla;
+    @Column(name = "nombreComercial")
+    private String nombreComercial;
 
-    @Column(name = "nombre")
-    private String nombre;
+    @Column(name = "fabricante")
+    private String fabricante;
 
-    @Column(name = "fechaAplicacion")
-    private LocalDate fechaAplicacion;
+    @Column(name = "registroSanitario")
+    private String registroSanitario;
 
-    @Column(name = "lote")
-    private String lote;
+    @Column(name = "presentacion")
+    private String presentacion;
 
-    @Column(name = "estado")
-    private String estado;
+    @Column(name = "existencias")
+    private int existencias;
+
+    @Column(name = "precio")
+    private double precio;
 
     public Vacuna() {
     }
 
-    public Vacuna(int idCartilla, String nombre, LocalDate fechaAplicacion,
-            String lote, String estado) {
-        this.idCartilla = idCartilla;
-        this.nombre = nombre;
-        this.fechaAplicacion = fechaAplicacion;
-        this.lote = lote;
-        this.estado = estado;
+    public Vacuna(String nombreComercial, String fabricante, String registroSanitario,
+            String presentacion, int existencias, double precio) {
+        this.nombreComercial = nombreComercial;
+        this.fabricante = fabricante;
+        this.registroSanitario = registroSanitario;
+        this.presentacion = presentacion;
+        this.existencias = existencias;
+        this.precio = precio;
     }
 
     public int getIdVacuna() {
@@ -52,43 +59,51 @@ public class Vacuna {
         this.idVacuna = idVacuna;
     }
 
-    public int getIdCartilla() {
-        return idCartilla;
+    public String getNombreComercial() {
+        return nombreComercial;
     }
 
-    public void setIdCartilla(int idCartilla) {
-        this.idCartilla = idCartilla;
+    public void setNombreComercial(String nombreComercial) {
+        this.nombreComercial = nombreComercial;
     }
 
-    public String getNombre() {
-        return nombre;
+    public String getFabricante() {
+        return fabricante;
     }
 
-    public void setNombre(String nombre) {
-        this.nombre = nombre;
+    public void setFabricante(String fabricante) {
+        this.fabricante = fabricante;
     }
 
-    public LocalDate getFechaAplicacion() {
-        return fechaAplicacion;
+    public String getRegistroSanitario() {
+        return registroSanitario;
     }
 
-    public void setFechaAplicacion(LocalDate fechaAplicacion) {
-        this.fechaAplicacion = fechaAplicacion;
+    public void setRegistroSanitario(String registroSanitario) {
+        this.registroSanitario = registroSanitario;
     }
 
-    public String getLote() {
-        return lote;
+    public String getPresentacion() {
+        return presentacion;
     }
 
-    public void setLote(String lote) {
-        this.lote = lote;
+    public void setPresentacion(String presentacion) {
+        this.presentacion = presentacion;
     }
 
-    public String getEstado() {
-        return estado;
+    public int getExistencias() {
+        return existencias;
     }
 
-    public void setEstado(String estado) {
-        this.estado = estado;
+    public void setExistencias(int existencias) {
+        this.existencias = existencias;
+    }
+
+    public double getPrecio() {
+        return precio;
+    }
+
+    public void setPrecio(double precio) {
+        this.precio = precio;
     }
 }
