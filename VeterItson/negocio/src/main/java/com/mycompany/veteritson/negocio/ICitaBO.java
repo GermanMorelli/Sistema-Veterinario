@@ -1,20 +1,23 @@
 package com.mycompany.veteritson.negocio;
 
-import com.mycompany.veteritson.entidades.Cita;
-import java.time.LocalDate;
+import dto.CitaDTO;
 import java.util.List;
+import java.time.LocalDate;
 
 public interface ICitaBO {
 
-    Cita registrar(Cita cita);
+    CitaDTO registrar(CitaDTO cita);
 
-    Cita actualizar(Cita cita);
+    /** Revisa que los datos de la cita sean válidos, sin guardarla (se usa antes de cobrarla). */
+    void validar(CitaDTO cita);
+
+    CitaDTO actualizar(CitaDTO cita);
 
     void eliminar(int id);
 
-    Cita buscarPorId(int id);
+    CitaDTO buscarPorId(int id);
 
-    List<Cita> listar();
+    List<CitaDTO> listar();
 
-    List<Cita> listarPorVeterinario(int idVet, LocalDate fecha);
+    List<CitaDTO> listarPorVeterinario(int idVet, LocalDate fecha);
 }

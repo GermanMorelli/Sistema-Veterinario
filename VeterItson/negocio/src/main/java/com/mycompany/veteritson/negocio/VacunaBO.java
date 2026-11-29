@@ -1,15 +1,13 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package com.mycompany.veteritson.negocio;
 
 import com.mycompany.veteritson.dao.IVacunaDao;
 import com.mycompany.veteritson.entidades.Vacuna;
+import dto.VacunaDTO;
 import java.util.List;
 import java.util.Objects;
 
 /**
+ * Reglas del catálogo de vacunas del almacén.
  *
  * @author Mario
  */
@@ -23,18 +21,20 @@ public class VacunaBO implements IVacunaBO {
     }
 
     @Override
-    public Vacuna registrar(Vacuna vacuna) {
+    public VacunaDTO registrar(VacunaDTO datos) {
+        Vacuna vacuna = Convertidor.aEntidad(datos);
         validarDatos(vacuna);
-        return vacunaDao.guardar(vacuna);
+        return Convertidor.aDTO(vacunaDao.guardar(vacuna));
     }
 
     @Override
-    public Vacuna actualizar(Vacuna vacuna) {
+    public VacunaDTO actualizar(VacunaDTO datos) {
+        Vacuna vacuna = Convertidor.aEntidad(datos);
         if (vacuna == null || vacuna.getIdVacuna() <= 0) {
             throw new IllegalArgumentException("La vacuna debe tener un ID válido.");
         }
         validarDatos(vacuna);
-        return vacunaDao.actualizar(vacuna);
+        return Convertidor.aDTO(vacunaDao.actualizar(vacuna));
     }
 
     @Override
@@ -44,40 +44,43 @@ public class VacunaBO implements IVacunaBO {
     }
 
     @Override
-    public Vacuna buscarPorId(int id) {
+    public VacunaDTO buscarPorId(int id) {
         validarId(id);
-        return vacunaDao.bucarPorId(id);
+        return Convertidor.aDTO(vacunaDao.buscarPorId(id));
     }
 
     @Override
-    public List<Vacuna> listar() {
-        return vacunaDao.listar();
+    public List<VacunaDTO> listar() {
+        return vacunaDao.listar().stream().map(Convertidor::aDTO).toList();
     }
 
     @Override
-    public List<Vacuna> listarPorCartilla(int idCartilla) {
-        validarId(idCartilla);
-        return vacunaDao.listarPorCartilla(idCartilla);
+    public List<VacunaDTO> buscar(String texto) {
+        List<Vacuna> encontradas = texto == null || texto.isBlank() ? vacunaDao.listar() : vacunaDao.buscar(texto);
+        return encontradas.stream().map(Convertidor::aDTO).toList();
     }
 
     private void validarDatos(Vacuna vacuna) {
         if (vacuna == null) {
             throw new IllegalArgumentException("La vacuna no puede ser null.");
         }
-        if (vacuna.getIdCartilla() <= 0) {
-            throw new IllegalArgumentException("La vacuna debe tener un ID de cartilla valido.");
+        if (vacuna.getNombreComercial() == null || vacuna.getNombreComercial().isBlank()) {
+            throw new IllegalArgumentException("El nombre comercial es obligatorio.");
         }
-        if (vacuna.getNombre() == null || vacuna.getNombre().isBlank()) {
-            throw new IllegalArgumentException("El nombre de la vacuna es obligatorio.");
+        if (vacuna.getFabricante() == null || vacuna.getFabricante().isBlank()) {
+            throw new IllegalArgumentException("El nombre del fabricante es obligatorio.");
         }
-        if (vacuna.getFechaAplicacion() == null) {
-            throw new IllegalArgumentException("La fecha de aplicacion es obligatoria.");
+        if (vacuna.getRegistroSanitario() == null || vacuna.getRegistroSanitario().isBlank()) {
+            throw new IllegalArgumentException("El registro sanitario es obligatorio.");
         }
-        if (vacuna.getLote() == null || vacuna.getLote().isBlank()) {
-            throw new IllegalArgumentException("El lote de la vacuna es obligatorio.");
+        if (vacuna.getPresentacion() == null || vacuna.getPresentacion().isBlank()) {
+            throw new IllegalArgumentException("La presentación es obligatoria.");
         }
-        if (vacuna.getEstado() == null || vacuna.getEstado().isBlank()) {
-            throw new IllegalArgumentException("El estado de la vacuna es obligatorio.");
+        if (vacuna.getExistencias() < 0) {
+            throw new IllegalArgumentException("Las existencias no pueden ser negativas.");
+        }
+        if (!Double.isFinite(vacuna.getPrecio()) || vacuna.getPrecio() <= 0) {
+            throw new IllegalArgumentException("El precio debe ser mayor que cero.");
         }
     }
 

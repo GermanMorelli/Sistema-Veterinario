@@ -2,6 +2,7 @@ package com.mycompany.veteritson.negocio;
 
 import com.mycompany.veteritson.dao.ICartillaDao;
 import com.mycompany.veteritson.entidades.Cartilla;
+import dto.CartillaDTO;
 import java.util.List;
 import java.util.Objects;
 
@@ -14,18 +15,20 @@ public class CartillaBO implements ICartillaBO {
     }
 
     @Override
-    public Cartilla registrar(Cartilla cartilla) {
+    public CartillaDTO registrar(CartillaDTO datos) {
+        Cartilla cartilla = Convertidor.aEntidad(datos);
         validarDatos(cartilla);
-        return cartillaDao.guardar(cartilla);
+        return Convertidor.aDTO(cartillaDao.guardar(cartilla));
     }
 
     @Override
-    public Cartilla actualizar(Cartilla cartilla) {
+    public CartillaDTO actualizar(CartillaDTO datos) {
+        Cartilla cartilla = Convertidor.aEntidad(datos);
         if (cartilla == null || cartilla.getIdCartilla() <= 0) {
             throw new IllegalArgumentException("La cartilla debe tener un ID valido.");
         }
         validarDatos(cartilla);
-        return cartillaDao.actualizar(cartilla);
+        return Convertidor.aDTO(cartillaDao.actualizar(cartilla));
     }
 
     @Override
@@ -35,20 +38,20 @@ public class CartillaBO implements ICartillaBO {
     }
 
     @Override
-    public Cartilla buscarPorId(int id) {
+    public CartillaDTO buscarPorId(int id) {
         validarId(id);
-        return cartillaDao.buscarPorId(id);
+        return Convertidor.aDTO(cartillaDao.buscarPorId(id));
     }
 
     @Override
-    public List<Cartilla> listar() {
-        return cartillaDao.listar();
+    public List<CartillaDTO> listar() {
+        return cartillaDao.listar().stream().map(Convertidor::aDTO).toList();
     }
 
     @Override
-    public Cartilla buscarPorMascota(int idMascota) {
+    public CartillaDTO buscarPorMascota(int idMascota) {
         validarId(idMascota);
-        return cartillaDao.buscarPorMascota(idMascota);
+        return Convertidor.aDTO(cartillaDao.buscarPorMascota(idMascota));
     }
 
     private void validarDatos(Cartilla cartilla) {

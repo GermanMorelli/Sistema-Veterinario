@@ -1,17 +1,17 @@
 package com.mycompany.veteritson.negocio;
 
-import com.mycompany.veteritson.entidades.Veterinario;
+import dto.VeterinarioDTO;
 import java.util.List;
 
 public interface IVeterinarioBO {
 
-    Veterinario registrar(Veterinario veterinario);
+    VeterinarioDTO registrar(VeterinarioDTO veterinario);
 
-    Veterinario actualizar(Veterinario veterinario);
+    VeterinarioDTO actualizar(VeterinarioDTO veterinario);
 
     void eliminar(int id);
 
-    Veterinario buscarPorId(int id);
+    VeterinarioDTO buscarPorId(int id);
 
-    List<Veterinario> listar();
+    List<VeterinarioDTO> listar();
 }
