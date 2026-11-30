@@ -4,6 +4,9 @@ module veteritson.negocio {
     requires transitive veteritson.dto;
     requires veteritson.entidades;
     requires veteritson.dao;
+    // Pasarela de pago Stripe y página local de retorno después de pagar
+    requires com.stripe;
+    requires jdk.httpserver;
 
     exports com.mycompany.veteritson.negocio;
 }

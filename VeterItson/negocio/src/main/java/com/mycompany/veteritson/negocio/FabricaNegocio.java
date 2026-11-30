@@ -6,6 +6,7 @@ import com.mycompany.veteritson.dao.CitaDao;
 import com.mycompany.veteritson.dao.ClienteDao;
 import com.mycompany.veteritson.dao.ConexionBD;
 import com.mycompany.veteritson.dao.MascotaDao;
+import com.mycompany.veteritson.dao.PagoDao;
 import jakarta.persistence.EntityManager;
 import com.mycompany.veteritson.dao.VacunaDao;
 import com.mycompany.veteritson.dao.VeterinarioDao;
@@ -24,9 +25,28 @@ public final class FabricaNegocio {
         ConexionBD.obtenerEntityManager();
     }
 
-    /** Cierra la conexión a la base de datos. */
-    public static void cerrar() {
+    /** Cierra la conexión a la base de datos y la pasarela de pago. */
+    public static synchronized void cerrar() {
+        if (pasarela != null) {
+            pasarela.cerrar();
+            pasarela = null;
+        }
         ConexionBD.cerrar();
+    }
+
+    private static IPasarelaPago pasarela;
+    private static TablaPrecios precios;
+
+    public static synchronized IPagoBO pagos() {
+        if (pasarela == null) {
+            pasarela = new PasarelaStripe();
+        }
+        if (precios == null) {
+            precios = new TablaPrecios();
+        }
+        EntityManager em = ConexionBD.obtenerEntityManager();
+        return new PagoBO(new PagoDao(em), citas(), aplicaciones(), new VacunaDao(em), new CartillaDao(em),
+                new MascotaDao(em), pasarela, precios);
     }
 
     public static IClienteBO clientes() {
