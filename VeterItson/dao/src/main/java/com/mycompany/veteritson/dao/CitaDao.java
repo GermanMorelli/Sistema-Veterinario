@@ -18,29 +18,53 @@ public class CitaDao implements ICitaDao {
     public Cita guardar(Cita cita) {
         EntityTransaction transaccion = entityManager.getTransaction();
         transaccion.begin();
-        entityManager.persist(cita);
-        transaccion.commit();
-        return cita;
+        try {
+            entityManager.persist(cita);
+            transaccion.commit();
+            return cita;
+        } catch (RuntimeException e) {
+            if (transaccion.isActive()) {
+                transaccion.rollback();
+            }
+            entityManager.clear();
+            throw e;
+        }
     }
 
     @Override
     public Cita actualizar(Cita cita) {
         EntityTransaction transaccion = entityManager.getTransaction();
         transaccion.begin();
-        Cita citaActualizada = entityManager.merge(cita);
-        transaccion.commit();
-        return citaActualizada;
+        try {
+            Cita citaActualizada = entityManager.merge(cita);
+            transaccion.commit();
+            return citaActualizada;
+        } catch (RuntimeException e) {
+            if (transaccion.isActive()) {
+                transaccion.rollback();
+            }
+            entityManager.clear();
+            throw e;
+        }
     }
 
     @Override
     public void eliminar(int id) {
         EntityTransaction transaccion = entityManager.getTransaction();
         transaccion.begin();
-        Cita cita = entityManager.find(Cita.class, id);
-        if (cita != null) {
-            entityManager.remove(cita);
+        try {
+            Cita cita = entityManager.find(Cita.class, id);
+            if (cita != null) {
+                entityManager.remove(cita);
+            }
+            transaccion.commit();
+        } catch (RuntimeException e) {
+            if (transaccion.isActive()) {
+                transaccion.rollback();
+            }
+            entityManager.clear();
+            throw e;
         }
-        transaccion.commit();
     }
 
     @Override

@@ -17,29 +17,53 @@ public class VeterinarioDao implements IVeterinarioDao {
     public Veterinario guardar(Veterinario veterinario) {
         EntityTransaction transaccion = entityManager.getTransaction();
         transaccion.begin();
-        entityManager.persist(veterinario);
-        transaccion.commit();
-        return veterinario;
+        try {
+            entityManager.persist(veterinario);
+            transaccion.commit();
+            return veterinario;
+        } catch (RuntimeException e) {
+            if (transaccion.isActive()) {
+                transaccion.rollback();
+            }
+            entityManager.clear();
+            throw e;
+        }
     }
 
     @Override
     public Veterinario actualizar(Veterinario veterinario) {
         EntityTransaction transaccion = entityManager.getTransaction();
         transaccion.begin();
-        Veterinario veterinarioActualizado = entityManager.merge(veterinario);
-        transaccion.commit();
-        return veterinarioActualizado;
+        try {
+            Veterinario veterinarioActualizado = entityManager.merge(veterinario);
+            transaccion.commit();
+            return veterinarioActualizado;
+        } catch (RuntimeException e) {
+            if (transaccion.isActive()) {
+                transaccion.rollback();
+            }
+            entityManager.clear();
+            throw e;
+        }
     }
 
     @Override
     public void eliminar(int id) {
         EntityTransaction transaccion = entityManager.getTransaction();
         transaccion.begin();
-        Veterinario veterinario = entityManager.find(Veterinario.class, id);
-        if (veterinario != null) {
-            entityManager.remove(veterinario);
+        try {
+            Veterinario veterinario = entityManager.find(Veterinario.class, id);
+            if (veterinario != null) {
+                entityManager.remove(veterinario);
+            }
+            transaccion.commit();
+        } catch (RuntimeException e) {
+            if (transaccion.isActive()) {
+                transaccion.rollback();
+            }
+            entityManager.clear();
+            throw e;
         }
-        transaccion.commit();
     }
 
     @Override

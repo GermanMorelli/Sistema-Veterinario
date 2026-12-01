@@ -17,29 +17,53 @@ public class ClienteDao implements IClienteDao {
     public Cliente guardar(Cliente cliente) {
         EntityTransaction transaccion = entityManager.getTransaction();
         transaccion.begin();
-        entityManager.persist(cliente);
-        transaccion.commit();
-        return cliente;
+        try {
+            entityManager.persist(cliente);
+            transaccion.commit();
+            return cliente;
+        } catch (RuntimeException e) {
+            if (transaccion.isActive()) {
+                transaccion.rollback();
+            }
+            entityManager.clear();
+            throw e;
+        }
     }
 
     @Override
     public Cliente actualizar(Cliente cliente) {
         EntityTransaction transaccion = entityManager.getTransaction();
         transaccion.begin();
-        Cliente clienteActualizado = entityManager.merge(cliente);
-        transaccion.commit();
-        return clienteActualizado;
+        try {
+            Cliente clienteActualizado = entityManager.merge(cliente);
+            transaccion.commit();
+            return clienteActualizado;
+        } catch (RuntimeException e) {
+            if (transaccion.isActive()) {
+                transaccion.rollback();
+            }
+            entityManager.clear();
+            throw e;
+        }
     }
 
     @Override
     public void eliminar(int id) {
         EntityTransaction transaccion = entityManager.getTransaction();
         transaccion.begin();
-        Cliente cliente = entityManager.find(Cliente.class, id);
-        if (cliente != null) {
-            entityManager.remove(cliente);
+        try {
+            Cliente cliente = entityManager.find(Cliente.class, id);
+            if (cliente != null) {
+                entityManager.remove(cliente);
+            }
+            transaccion.commit();
+        } catch (RuntimeException e) {
+            if (transaccion.isActive()) {
+                transaccion.rollback();
+            }
+            entityManager.clear();
+            throw e;
         }
-        transaccion.commit();
     }
 
     @Override
