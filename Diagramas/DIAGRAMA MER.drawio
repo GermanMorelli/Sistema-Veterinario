@@ -1,0 +1,460 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="mer-sistemavet" name="MER SistemaVet">
+    <mxGraphModel dx="1848" dy="898" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1250" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ent_Veterinario" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="Veterinario" vertex="1">
+          <mxGeometry height="40" width="120" x="140" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_Cliente" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="Cliente" vertex="1">
+          <mxGeometry height="40" width="120" x="640" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_Cita" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="Cita" vertex="1">
+          <mxGeometry height="40" width="120" x="340" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_Mascota" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="Mascota" vertex="1">
+          <mxGeometry height="40" width="120" x="840" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_Cartilla" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="Cartilla" vertex="1">
+          <mxGeometry height="40" width="120" x="1290" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_Aplicacion" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="Aplicacion" vertex="1">
+          <mxGeometry height="40" width="120" x="1290" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_Pago" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="Pago" vertex="1">
+          <mxGeometry height="40" width="120" x="500" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;fontStyle=4;" value="idVeterinario" vertex="1">
+          <mxGeometry height="36" width="110" x="40" y="102" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="ent_Veterinario" style="endArrow=none;html=1;" target="a2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="nombre" vertex="1">
+          <mxGeometry height="36" width="110" x="120" y="47" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="ent_Veterinario" style="endArrow=none;html=1;" target="a4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="telefono" vertex="1">
+          <mxGeometry height="36" width="110" x="235" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="ent_Veterinario" style="endArrow=none;html=1;" target="a6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="correo" vertex="1">
+          <mxGeometry height="36" width="110" x="315" y="117" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="ent_Veterinario" style="endArrow=none;html=1;" target="a8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="cedula" vertex="1">
+          <mxGeometry height="36" width="110" x="330" y="187" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="ent_Veterinario" style="endArrow=none;html=1;" target="a10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a12" parent="1" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;fontSize=11;" value="diasDisponible" vertex="1">
+          <mxGeometry height="36" width="110" x="320" y="252" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="ent_Veterinario" style="endArrow=none;html=1;" target="a12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a14" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;fontStyle=4;" value="idCliente" vertex="1">
+          <mxGeometry height="36" width="110" x="510" y="97" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="ent_Cliente" style="endArrow=none;html=1;" target="a14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a16" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="nombre" vertex="1">
+          <mxGeometry height="36" width="110" x="610" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="ent_Cliente" style="endArrow=none;html=1;" target="a16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a18" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="telefono" vertex="1">
+          <mxGeometry height="36" width="110" x="735" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" source="ent_Cliente" style="endArrow=none;html=1;" target="a18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a20" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="correo" vertex="1">
+          <mxGeometry height="36" width="110" x="805" y="132" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" edge="1" parent="1" source="ent_Cliente" style="endArrow=none;html=1;" target="a20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a22" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;fontStyle=4;" value="idCita" vertex="1">
+          <mxGeometry height="36" width="110" x="200" y="567" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" edge="1" parent="1" source="ent_Cita" style="endArrow=none;html=1;" target="a22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a24" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="fecha" vertex="1">
+          <mxGeometry height="36" width="110" x="245" y="637" as="geometry" />
+        </mxCell>
+        <mxCell id="e25" edge="1" parent="1" source="ent_Cita" style="endArrow=none;html=1;" target="a24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a26" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="hora" vertex="1">
+          <mxGeometry height="36" width="110" x="330" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="e27" edge="1" parent="1" source="ent_Cita" style="endArrow=none;html=1;" target="a26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a28" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="motivo" vertex="1">
+          <mxGeometry height="36" width="110" x="525" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="e29" edge="1" parent="1" source="ent_Cita" style="endArrow=none;html=1;" target="a28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a30" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="estado" vertex="1">
+          <mxGeometry height="36" width="110" x="495" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="e31" edge="1" parent="1" source="ent_Cita" style="endArrow=none;html=1;" target="a30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a32" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;fontStyle=4;" value="idMascota" vertex="1">
+          <mxGeometry height="36" width="110" x="700" y="407" as="geometry" />
+        </mxCell>
+        <mxCell id="e33" edge="1" parent="1" source="ent_Mascota" style="endArrow=none;html=1;" target="a32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a34" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="nombre" vertex="1">
+          <mxGeometry height="36" width="110" x="860" y="362" as="geometry" />
+        </mxCell>
+        <mxCell id="e35" edge="1" parent="1" source="ent_Mascota" style="endArrow=none;html=1;" target="a34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a36" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="especie" vertex="1">
+          <mxGeometry height="36" width="110" x="975" y="382" as="geometry" />
+        </mxCell>
+        <mxCell id="e37" edge="1" parent="1" source="ent_Mascota" style="endArrow=none;html=1;" target="a36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a38" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="raza" vertex="1">
+          <mxGeometry height="36" width="110" x="980" y="427" as="geometry" />
+        </mxCell>
+        <mxCell id="e39" edge="1" parent="1" source="ent_Mascota" style="endArrow=none;html=1;" target="a38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a40" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="sexo" vertex="1">
+          <mxGeometry height="36" width="110" x="725" y="592" as="geometry" />
+        </mxCell>
+        <mxCell id="e41" edge="1" parent="1" source="ent_Mascota" style="endArrow=none;html=1;" target="a40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a42" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="peso" vertex="1">
+          <mxGeometry height="36" width="110" x="850" y="642" as="geometry" />
+        </mxCell>
+        <mxCell id="e43" edge="1" parent="1" source="ent_Mascota" style="endArrow=none;html=1;" target="a42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a46" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="imagen" vertex="1">
+          <mxGeometry height="36" width="110" x="980" y="587" as="geometry" />
+        </mxCell>
+        <mxCell id="e47" edge="1" parent="1" source="ent_Mascota" style="endArrow=none;html=1;" target="a46">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a48" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;fontStyle=4;" value="idCartilla" vertex="1">
+          <mxGeometry height="36" width="110" x="1225" y="387" as="geometry" />
+        </mxCell>
+        <mxCell id="e49" edge="1" parent="1" source="ent_Cartilla" style="endArrow=none;html=1;" target="a48">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a50" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="fechaCreacion" vertex="1">
+          <mxGeometry height="36" width="110" x="1385" y="387" as="geometry" />
+        </mxCell>
+        <mxCell id="e51" edge="1" parent="1" source="ent_Cartilla" style="endArrow=none;html=1;" target="a50">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a60" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;fontStyle=4;" value="idAplicacion" vertex="1">
+          <mxGeometry height="36" width="110" x="1465" y="757" as="geometry" />
+        </mxCell>
+        <mxCell id="e61" edge="1" parent="1" source="ent_Aplicacion" style="endArrow=none;html=1;" target="a60">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a54" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="fechaAplicacion" vertex="1">
+          <mxGeometry height="36" width="110" x="1510" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="e55" edge="1" parent="1" source="ent_Aplicacion" style="endArrow=none;html=1;" target="a54">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a56" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="lote" vertex="1">
+          <mxGeometry height="36" width="110" x="1500" y="895" as="geometry" />
+        </mxCell>
+        <mxCell id="e57" edge="1" parent="1" source="ent_Aplicacion" style="endArrow=none;html=1;" target="a56">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a58" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="estado" vertex="1">
+          <mxGeometry height="36" width="110" x="1430" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="e59" edge="1" parent="1" source="ent_Aplicacion" style="endArrow=none;html=1;" target="a58">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;fontStyle=4;" value="idPago" vertex="1">
+          <mxGeometry height="36" width="110" x="345" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="pe1" edge="1" parent="1" source="ent_Pago" style="endArrow=none;html=1;" target="p1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="fechaCreacion" vertex="1">
+          <mxGeometry height="36" width="110" x="355" y="838" as="geometry" />
+        </mxCell>
+        <mxCell id="pe2" edge="1" parent="1" source="ent_Pago" style="endArrow=none;html=1;" target="p2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="concepto" vertex="1">
+          <mxGeometry height="36" width="110" x="335" y="962" as="geometry" />
+        </mxCell>
+        <mxCell id="pe3" edge="1" parent="1" source="ent_Pago" style="endArrow=none;html=1;" target="p3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="descripcion" vertex="1">
+          <mxGeometry height="36" width="110" x="380" y="1022" as="geometry" />
+        </mxCell>
+        <mxCell id="pe4" edge="1" parent="1" source="ent_Pago" style="endArrow=none;html=1;" target="p4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="monto" vertex="1">
+          <mxGeometry height="36" width="110" x="480" y="1072" as="geometry" />
+        </mxCell>
+        <mxCell id="pe5" edge="1" parent="1" source="ent_Pago" style="endArrow=none;html=1;" target="p5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="moneda" vertex="1">
+          <mxGeometry height="36" width="110" x="600" y="1072" as="geometry" />
+        </mxCell>
+        <mxCell id="pe6" edge="1" parent="1" source="ent_Pago" style="endArrow=none;html=1;" target="p6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p7" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="estado" vertex="1">
+          <mxGeometry height="36" width="110" x="700" y="1022" as="geometry" />
+        </mxCell>
+        <mxCell id="pe7" edge="1" parent="1" source="ent_Pago" style="endArrow=none;html=1;" target="p7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="stripeSesionId" vertex="1">
+          <mxGeometry height="36" width="120" x="745" y="965" as="geometry" />
+        </mxCell>
+        <mxCell id="pe8" edge="1" parent="1" source="ent_Pago" style="endArrow=none;html=1;" target="p8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p9" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="fechaPago" vertex="1">
+          <mxGeometry height="36" width="110" x="660" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="pe9" edge="1" parent="1" source="ent_Pago" style="endArrow=none;html=1;" target="p9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_atiende" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;" value="atiende" vertex="1">
+          <mxGeometry height="60" width="110" x="245" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="e64" edge="1" parent="1" source="ent_Veterinario" style="endArrow=none;html=1;" target="rel_atiende">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t65" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" value="1..1" vertex="1">
+          <mxGeometry height="20" width="40" x="195.552" y="242.173" as="geometry" />
+        </mxCell>
+        <mxCell id="e66" edge="1" parent="1" source="rel_atiende" style="endArrow=none;html=1;" target="ent_Cita">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t67" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" value="1..N" vertex="1">
+          <mxGeometry height="20" width="40" x="364.448" y="437.827" as="geometry" />
+        </mxCell>
+        <mxCell id="t68" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1:N" vertex="1">
+          <mxGeometry height="20" width="40" x="280" y="298" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_solicita" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;" value="solicita" vertex="1">
+          <mxGeometry height="60" width="110" x="495" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="e69" edge="1" parent="1" source="ent_Cliente" style="endArrow=none;html=1;" target="rel_solicita">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t70" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" value="1..1" vertex="1">
+          <mxGeometry height="20" width="40" x="628.887" y="218.485" as="geometry" />
+        </mxCell>
+        <mxCell id="e71" edge="1" parent="1" source="rel_solicita" style="endArrow=none;html=1;" target="ent_Cita">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t72" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" value="1..N" vertex="1">
+          <mxGeometry height="20" width="40" x="431.113" y="461.515" as="geometry" />
+        </mxCell>
+        <mxCell id="t73" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1:N" vertex="1">
+          <mxGeometry height="20" width="40" x="530" y="298" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_pertenece" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;" value="pertenece" vertex="1">
+          <mxGeometry height="60" width="110" x="745" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="e74" edge="1" parent="1" source="ent_Cliente" style="endArrow=none;html=1;" target="rel_pertenece">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t75" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" value="1..1" vertex="1">
+          <mxGeometry height="20" width="40" x="699.775" y="241.949" as="geometry" />
+        </mxCell>
+        <mxCell id="e76" edge="1" parent="1" source="rel_pertenece" style="endArrow=none;html=1;" target="ent_Mascota">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t77" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" value="1..N" vertex="1">
+          <mxGeometry height="20" width="40" x="867.83" y="437.754" as="geometry" />
+        </mxCell>
+        <mxCell id="t78" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1:N" vertex="1">
+          <mxGeometry height="20" width="40" x="780" y="278" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_asiste" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;" value="asiste" vertex="1">
+          <mxGeometry height="60" width="110" x="595" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="e79" edge="1" parent="1" source="ent_Cita" style="endArrow=none;html=1;" target="rel_asiste">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t80" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" value="1..N" vertex="1">
+          <mxGeometry height="20" width="40" x="468" y="476" as="geometry" />
+        </mxCell>
+        <mxCell id="e81" edge="1" parent="1" source="rel_asiste" style="endArrow=none;html=1;" target="ent_Mascota">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t82" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" value="1..1" vertex="1">
+          <mxGeometry height="20" width="40" x="792" y="474" as="geometry" />
+        </mxCell>
+        <mxCell id="t83" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="N:1" vertex="1">
+          <mxGeometry height="20" width="40" x="630" y="448" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_tiene" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;" value="tiene" vertex="1">
+          <mxGeometry height="60" width="110" x="1070" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="e84" edge="1" parent="1" source="ent_Mascota" style="endArrow=none;html=1;" target="rel_tiene">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t85" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" value="1..1" vertex="1">
+          <mxGeometry height="20" width="40" x="968" y="506" as="geometry" />
+        </mxCell>
+        <mxCell id="e86" edge="1" parent="1" source="rel_tiene" style="endArrow=none;html=1;" target="ent_Cartilla">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t87" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" value="1..1" vertex="1">
+          <mxGeometry height="20" width="40" x="1242" y="474" as="geometry" />
+        </mxCell>
+        <mxCell id="t88" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1:1" vertex="1">
+          <mxGeometry height="20" width="40" x="1105" y="448" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_registra" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;" value="registra" vertex="1">
+          <mxGeometry height="60" width="110" x="1295" y="645" as="geometry" />
+        </mxCell>
+        <mxCell id="e89" edge="1" parent="1" source="ent_Cartilla" style="endArrow=none;html=1;" target="rel_registra">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t90" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" value="1..1" vertex="1">
+          <mxGeometry height="20" width="40" x="1314" y="538" as="geometry" />
+        </mxCell>
+        <mxCell id="e91" edge="1" parent="1" source="rel_registra" style="endArrow=none;html=1;" target="ent_Aplicacion">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t92" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" value="0..N" vertex="1">
+          <mxGeometry height="20" width="40" x="1346" y="792" as="geometry" />
+        </mxCell>
+        <mxCell id="t93" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1:N" vertex="1">
+          <mxGeometry height="20" width="40" x="1330" y="623" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_cobraCita" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;" value="cobra" vertex="1">
+          <mxGeometry height="60" width="110" x="500" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="ec1" edge="1" parent="1" source="ent_Cita" style="endArrow=none;html=1;" target="rel_cobraCita">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tc1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" value="0..1" vertex="1">
+          <mxGeometry height="20" width="40" x="420" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="ec2" edge="1" parent="1" source="rel_cobraCita" style="endArrow=none;html=1;" target="ent_Pago">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tc2" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" value="0..1" vertex="1">
+          <mxGeometry height="20" width="40" x="565" y="868" as="geometry" />
+        </mxCell>
+        <mxCell id="tc3" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1:1" vertex="1">
+          <mxGeometry height="20" width="40" x="535" y="738" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_cobraVacuna" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;" value="cobra" vertex="1">
+          <mxGeometry height="60" width="110" x="950" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="ev1" edge="1" parent="1" source="ent_Aplicacion" style="endArrow=none;html=1;" target="rel_cobraVacuna">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tv1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" value="0..1" vertex="1">
+          <mxGeometry height="20" width="40" x="1240" y="868" as="geometry" />
+        </mxCell>
+        <mxCell id="ev2" edge="1" parent="1" source="rel_cobraVacuna" style="endArrow=none;html=1;" target="ent_Pago">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tv2" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" value="0..1" vertex="1">
+          <mxGeometry height="20" width="40" x="630" y="896" as="geometry" />
+        </mxCell>
+        <mxCell id="tv3" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1:1" vertex="1">
+          <mxGeometry height="20" width="40" x="985" y="858" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_Vacuna" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="Vacuna" vertex="1">
+          <mxGeometry height="40" width="120" x="1290" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="cv1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;fontStyle=4;" value="idVacuna" vertex="1">
+          <mxGeometry height="36" width="110" x="1125" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="cve1" edge="1" parent="1" source="ent_Vacuna" style="endArrow=none;html=1;" target="cv1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cv2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="nombreComercial" vertex="1">
+          <mxGeometry height="36" width="120" x="1105" y="1095" as="geometry" />
+        </mxCell>
+        <mxCell id="cve2" edge="1" parent="1" source="ent_Vacuna" style="endArrow=none;html=1;" target="cv2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cv3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="fabricante" vertex="1">
+          <mxGeometry height="36" width="110" x="1160" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="cve3" edge="1" parent="1" source="ent_Vacuna" style="endArrow=none;html=1;" target="cv3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cv4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="registroSanitario" vertex="1">
+          <mxGeometry height="36" width="125" x="1450" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="cve4" edge="1" parent="1" source="ent_Vacuna" style="endArrow=none;html=1;" target="cv4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cv5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="presentacion" vertex="1">
+          <mxGeometry height="36" width="110" x="1475" y="1095" as="geometry" />
+        </mxCell>
+        <mxCell id="cve5" edge="1" parent="1" source="ent_Vacuna" style="endArrow=none;html=1;" target="cv5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cv6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="existencias" vertex="1">
+          <mxGeometry height="36" width="110" x="1420" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="cve6" edge="1" parent="1" source="ent_Vacuna" style="endArrow=none;html=1;" target="cv6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cv7" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" value="precio" vertex="1">
+          <mxGeometry height="36" width="110" x="1295" y="1175" as="geometry" />
+        </mxCell>
+        <mxCell id="cve7" edge="1" parent="1" source="ent_Vacuna" style="endArrow=none;html=1;" target="cv7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_corresponde" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;" value="corresponde" vertex="1">
+          <mxGeometry height="60" width="110" x="1295" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="ecr1" edge="1" parent="1" source="ent_Vacuna" style="endArrow=none;html=1;" target="rel_corresponde">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tcr1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" value="1..1" vertex="1">
+          <mxGeometry height="20" width="40" x="1356" y="1052" as="geometry" />
+        </mxCell>
+        <mxCell id="ecr2" edge="1" parent="1" source="rel_corresponde" style="endArrow=none;html=1;" target="ent_Aplicacion">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tcr2" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;" value="0..N" vertex="1">
+          <mxGeometry height="20" width="40" x="1356" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="tcr3" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1:N" vertex="1">
+          <mxGeometry height="20" width="40" x="1250" y="968" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

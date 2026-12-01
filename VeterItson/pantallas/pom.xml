@@ -20,7 +20,7 @@
         </dependency>
         <dependency>
             <groupId>com.mycompany</groupId>
-            <artifactId>entidades</artifactId>
+            <artifactId>NegocioDTO</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>

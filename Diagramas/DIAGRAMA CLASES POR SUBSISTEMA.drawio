@@ -1,0 +1,366 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Subsistemas" id="clasesSubsistemas">
+    <mxGraphModel dx="2688" dy="1306" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="titulo" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=20;" value="&lt;b&gt;Diagrama de clases por subsistemas – Sistema Veterinario&lt;/b&gt;" vertex="1">
+          <mxGeometry height="36" width="900" x="30" y="4" as="geometry" />
+        </mxCell>
+        <mxCell id="subCitas" parent="1" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=210;tabHeight=26;tabPosition=left;html=1;whiteSpace=wrap;container=1;collapsible=0;recursiveResize=0;verticalAlign=top;align=left;spacingLeft=10;" value="«Subsistema»&lt;br&gt;Gestión de Citas" vertex="1">
+          <mxGeometry height="620" width="780" x="30" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Veterinario" parent="subCitas" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Veterinario" vertex="1">
+          <mxGeometry height="194" width="260" x="40" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Veterinario_a" parent="Veterinario" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- idVeterinario: int&lt;/div&gt;&lt;div&gt;- nombre: String&lt;/div&gt;&lt;div&gt;- telefono: String&lt;/div&gt;&lt;div&gt;- correo: String&lt;/div&gt;&lt;div&gt;- cedula: String&lt;/div&gt;&lt;div&gt;- diasDisponible: List&amp;lt;String&amp;gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="104" width="260" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Veterinario_l" parent="Veterinario" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="260" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="Veterinario_m" parent="Veterinario" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Veterinario()&lt;/div&gt;&lt;div&gt;+ Veterinario(nombre, telefono, correo, cedula, diasDisponible)&lt;/div&gt;&lt;div&gt;+ getters y setters&lt;/div&gt;" vertex="1">
+          <mxGeometry height="56" width="260" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="Cliente" parent="subCitas" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Cliente" vertex="1">
+          <mxGeometry height="162" width="240" x="500" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Cliente_a" parent="Cliente" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- idCliente: int&lt;/div&gt;&lt;div&gt;- nombre: String&lt;/div&gt;&lt;div&gt;- telefono: String&lt;/div&gt;&lt;div&gt;- correo: String&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="240" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Cliente_l" parent="Cliente" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="240" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="Cliente_m" parent="Cliente" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Cliente()&lt;/div&gt;&lt;div&gt;+ Cliente(nombre, telefono, correo)&lt;/div&gt;&lt;div&gt;+ getters y setters&lt;/div&gt;" vertex="1">
+          <mxGeometry height="56" width="240" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="Cita" parent="subCitas" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Cita" vertex="1">
+          <mxGeometry height="226" width="400" x="180" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="Cita_a" parent="Cita" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- idCita: int&lt;/div&gt;&lt;div&gt;- idCliente: int&lt;/div&gt;&lt;div&gt;- idMascota: int&lt;/div&gt;&lt;div&gt;- idVeterinario: int&lt;/div&gt;&lt;div&gt;- fecha: LocalDate&lt;/div&gt;&lt;div&gt;- hora: LocalTime&lt;/div&gt;&lt;div&gt;- motivo: String&lt;/div&gt;&lt;div&gt;- estado: String&lt;/div&gt;" vertex="1">
+          <mxGeometry height="136" width="400" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Cita_l" parent="Cita" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="400" y="162" as="geometry" />
+        </mxCell>
+        <mxCell id="Cita_m" parent="Cita" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Cita()&lt;/div&gt;&lt;div&gt;+ Cita(idCliente, idMascota, idVeterinario, fecha, hora, motivo, estado)&lt;/div&gt;&lt;div&gt;+ getters y setters&lt;/div&gt;" vertex="1">
+          <mxGeometry height="56" width="400" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="subExp" parent="1" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=210;tabHeight=26;tabPosition=left;html=1;whiteSpace=wrap;container=1;collapsible=0;recursiveResize=0;verticalAlign=top;align=left;spacingLeft=10;" value="«Subsistema»&lt;br&gt;Expediente de la Mascota" vertex="1">
+          <mxGeometry height="620" width="760" x="870" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Mascota" parent="subExp" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Mascota" vertex="1">
+          <mxGeometry height="250" width="260" x="40" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mascota_a" parent="Mascota" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- idMascota: int&lt;/div&gt;&lt;div&gt;- idCliente: int&lt;/div&gt;&lt;div&gt;- nombre: String&lt;/div&gt;&lt;div&gt;- especie: String&lt;/div&gt;&lt;div&gt;- raza: String&lt;/div&gt;&lt;div&gt;- sexo: String&lt;/div&gt;&lt;div&gt;- peso: double&lt;/div&gt;&lt;div&gt;- imagen: String&lt;/div&gt;" vertex="1">
+          <mxGeometry height="136" width="260" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Mascota_l" parent="Mascota" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="260" y="162" as="geometry" />
+        </mxCell>
+        <mxCell id="Mascota_m" parent="Mascota" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Mascota()&lt;/div&gt;&lt;div&gt;+ Mascota(idCliente, nombre, especie, raza, sexo, peso, imagen)&lt;/div&gt;&lt;div&gt;+ getters y setters&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="260" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="Cartilla" parent="subExp" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Cartilla" vertex="1">
+          <mxGeometry height="146" width="260" x="460" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Cartilla_a" parent="Cartilla" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- idCartilla: int&lt;/div&gt;&lt;div&gt;- idMascota: int&lt;/div&gt;&lt;div&gt;- fechaCreacion: LocalDate&lt;/div&gt;" vertex="1">
+          <mxGeometry height="56" width="260" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Cartilla_l" parent="Cartilla" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="260" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="Cartilla_m" parent="Cartilla" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Cartilla()&lt;/div&gt;&lt;div&gt;+ Cartilla(idMascota, fechaCreacion)&lt;/div&gt;&lt;div&gt;+ getters y setters&lt;/div&gt;" vertex="1">
+          <mxGeometry height="56" width="260" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Aplicacion" parent="subExp" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Aplicacion" vertex="1">
+          <mxGeometry height="270" width="320" x="380" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="Aplicacion_a" parent="Aplicacion" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;u&gt;+ APLICADA: String = &quot;Aplicada&quot;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ PENDIENTE: String = &quot;Pendiente&quot;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ CANCELADA: String = &quot;Cancelada&quot;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;- idAplicacion: int&lt;/div&gt;&lt;div&gt;- idCartilla: int&lt;/div&gt;&lt;div&gt;- idVacuna: int&lt;/div&gt;&lt;div&gt;- fechaAplicacion: LocalDate&lt;/div&gt;&lt;div&gt;- lote: String&lt;/div&gt;&lt;div&gt;- estado: String&lt;/div&gt;" vertex="1">
+          <mxGeometry height="152" width="320" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Aplicacion_l" parent="Aplicacion" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="320" y="178" as="geometry" />
+        </mxCell>
+        <mxCell id="Aplicacion_m" parent="Aplicacion" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Aplicacion()&lt;/div&gt;&lt;div&gt;+ Aplicacion(idCartilla, idVacuna, fechaAplicacion, lote, estado)&lt;/div&gt;&lt;div&gt;+ getters y setters&lt;/div&gt;" vertex="1">
+          <mxGeometry height="84" width="320" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="subAlm" parent="1" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=210;tabHeight=26;tabPosition=left;html=1;whiteSpace=wrap;container=1;collapsible=0;recursiveResize=0;verticalAlign=top;align=left;spacingLeft=10;" value="«Subsistema»&lt;br&gt;Almacén de Vacunas" vertex="1">
+          <mxGeometry height="330" width="760" x="870" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="Vacuna" parent="subAlm" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Vacuna" vertex="1">
+          <mxGeometry height="226" width="320" x="400" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Vacuna_a" parent="Vacuna" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- idVacuna: int&lt;/div&gt;&lt;div&gt;- nombreComercial: String&lt;/div&gt;&lt;div&gt;- fabricante: String&lt;/div&gt;&lt;div&gt;- registroSanitario: String&lt;/div&gt;&lt;div&gt;- presentacion: String&lt;/div&gt;&lt;div&gt;- existencias: int&lt;/div&gt;&lt;div&gt;- precio: double&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="320" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Vacuna_l" parent="Vacuna" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="320" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="Vacuna_m" parent="Vacuna" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Vacuna()&lt;/div&gt;&lt;div&gt;+ Vacuna(nombreComercial, fabricante, registroSanitario,&lt;/div&gt;&lt;div&gt;      presentacion, existencias, precio)&lt;/div&gt;&lt;div&gt;+ getters y setters&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="320" y="154" as="geometry" />
+        </mxCell>
+        <mxCell id="subPag" parent="1" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=210;tabHeight=26;tabPosition=left;html=1;whiteSpace=wrap;container=1;collapsible=0;recursiveResize=0;verticalAlign=top;align=left;spacingLeft=10;" value="«Subsistema»&lt;br&gt;Pagos (Stripe)" vertex="1">
+          <mxGeometry height="470" width="780" x="30" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="Pago" parent="subPag" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Pago" vertex="1">
+          <mxGeometry height="354" width="400" x="190" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Pago_a" parent="Pago" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;u&gt;+ CONCEPTO_CITA: String = &quot;Cita&quot;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ CONCEPTO_VACUNA: String = &quot;Vacuna&quot;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ PENDIENTE: String = &quot;Pendiente&quot;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ PAGADO: String = &quot;Pagado&quot;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ CANCELADO: String = &quot;Cancelado&quot;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;- idPago: int&lt;/div&gt;&lt;div&gt;- concepto: String&lt;/div&gt;&lt;div&gt;- idCita: Integer&lt;/div&gt;&lt;div&gt;- idAplicacion: Integer&lt;/div&gt;&lt;div&gt;- descripcion: String&lt;/div&gt;&lt;div&gt;- monto: double&lt;/div&gt;&lt;div&gt;- moneda: String&lt;/div&gt;&lt;div&gt;- estado: String&lt;/div&gt;&lt;div&gt;- stripeSesionId: String&lt;/div&gt;&lt;div&gt;- fechaCreacion: LocalDateTime&lt;/div&gt;&lt;div&gt;- fechaPago: LocalDateTime&lt;/div&gt;" vertex="1">
+          <mxGeometry height="264" width="400" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Pago_l" parent="Pago" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="400" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="Pago_m" parent="Pago" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ Pago()&lt;/div&gt;&lt;div&gt;+ Pago(concepto, idCita, idAplicacion, descripcion, monto, moneda)&lt;/div&gt;&lt;div&gt;+ getters y setters&lt;/div&gt;" vertex="1">
+          <mxGeometry height="56" width="400" y="298" as="geometry" />
+        </mxCell>
+        <mxCell id="subDto" parent="1" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=210;tabHeight=26;tabPosition=left;html=1;whiteSpace=wrap;container=1;collapsible=0;recursiveResize=0;verticalAlign=top;align=left;spacingLeft=10;" value="«Paquete»&lt;br&gt;dto (módulo NegocioDTO)" vertex="1">
+          <mxGeometry height="210" width="1600" x="50" y="1240" as="geometry" />
+        </mxCell>
+        <mxCell id="ClienteDTO" parent="subDto" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="ClienteDTO" vertex="1">
+          <mxGeometry height="98" width="126" x="20" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ClienteDTO_a" parent="ClienteDTO" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;mismos atributos&lt;/div&gt;&lt;div&gt;que Cliente&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="126" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ClienteDTO_l" parent="ClienteDTO" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="126" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="ClienteDTO_m" parent="ClienteDTO" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ getters y setters&lt;/div&gt;" vertex="1">
+          <mxGeometry height="24" width="126" y="74" as="geometry" />
+        </mxCell>
+        <mxCell id="MascotaDTO" parent="subDto" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="MascotaDTO" vertex="1">
+          <mxGeometry height="98" width="126" x="152" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="MascotaDTO_a" parent="MascotaDTO" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;mismos atributos&lt;/div&gt;&lt;div&gt;que Mascota&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="126" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="MascotaDTO_l" parent="MascotaDTO" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="126" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="MascotaDTO_m" parent="MascotaDTO" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ getters y setters&lt;/div&gt;" vertex="1">
+          <mxGeometry height="24" width="126" y="74" as="geometry" />
+        </mxCell>
+        <mxCell id="VeterinarioDTO" parent="subDto" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="VeterinarioDTO" vertex="1">
+          <mxGeometry height="98" width="126" x="284" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VeterinarioDTO_a" parent="VeterinarioDTO" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;mismos atributos&lt;/div&gt;&lt;div&gt;que Veterinario&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="126" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="VeterinarioDTO_l" parent="VeterinarioDTO" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="126" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="VeterinarioDTO_m" parent="VeterinarioDTO" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ getters y setters&lt;/div&gt;" vertex="1">
+          <mxGeometry height="24" width="126" y="74" as="geometry" />
+        </mxCell>
+        <mxCell id="CitaDTO" parent="subDto" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="CitaDTO" vertex="1">
+          <mxGeometry height="98" width="126" x="416" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="CitaDTO_a" parent="CitaDTO" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;mismos atributos&lt;/div&gt;&lt;div&gt;que Cita&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="126" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="CitaDTO_l" parent="CitaDTO" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="126" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="CitaDTO_m" parent="CitaDTO" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ getters y setters&lt;/div&gt;" vertex="1">
+          <mxGeometry height="24" width="126" y="74" as="geometry" />
+        </mxCell>
+        <mxCell id="CartillaDTO" parent="subDto" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="CartillaDTO" vertex="1">
+          <mxGeometry height="98" width="126" x="548" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="CartillaDTO_a" parent="CartillaDTO" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;mismos atributos&lt;/div&gt;&lt;div&gt;que Cartilla&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="126" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="CartillaDTO_l" parent="CartillaDTO" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="126" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="CartillaDTO_m" parent="CartillaDTO" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ getters y setters&lt;/div&gt;" vertex="1">
+          <mxGeometry height="24" width="126" y="74" as="geometry" />
+        </mxCell>
+        <mxCell id="AplicacionDTO" parent="subDto" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="AplicacionDTO" vertex="1">
+          <mxGeometry height="98" width="126" x="680" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="AplicacionDTO_a" parent="AplicacionDTO" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;mismos atributos&lt;/div&gt;&lt;div&gt;que Aplicacion&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="126" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="AplicacionDTO_l" parent="AplicacionDTO" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="126" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="AplicacionDTO_m" parent="AplicacionDTO" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ getters y setters&lt;/div&gt;" vertex="1">
+          <mxGeometry height="24" width="126" y="74" as="geometry" />
+        </mxCell>
+        <mxCell id="VacunaDTO" parent="subDto" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="VacunaDTO" vertex="1">
+          <mxGeometry height="98" width="126" x="812" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VacunaDTO_a" parent="VacunaDTO" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;mismos atributos&lt;/div&gt;&lt;div&gt;que Vacuna&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="126" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="VacunaDTO_l" parent="VacunaDTO" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="126" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="VacunaDTO_m" parent="VacunaDTO" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ getters y setters&lt;/div&gt;" vertex="1">
+          <mxGeometry height="24" width="126" y="74" as="geometry" />
+        </mxCell>
+        <mxCell id="PagoDTO" parent="subDto" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="PagoDTO" vertex="1">
+          <mxGeometry height="98" width="126" x="944" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="PagoDTO_a" parent="PagoDTO" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;mismos atributos&lt;/div&gt;&lt;div&gt;que Pago&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="126" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="PagoDTO_l" parent="PagoDTO" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="126" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="PagoDTO_m" parent="PagoDTO" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ getters y setters&lt;/div&gt;" vertex="1">
+          <mxGeometry height="24" width="126" y="74" as="geometry" />
+        </mxCell>
+        <mxCell id="CobroDTO" parent="subDto" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="CobroDTO" vertex="1">
+          <mxGeometry height="130" width="170" x="1076" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="CobroDTO_a" parent="CobroDTO" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- idSesion: String&lt;/div&gt;&lt;div&gt;- url: String&lt;/div&gt;&lt;div&gt;- descripcion: String&lt;/div&gt;&lt;div&gt;- monto: double&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="170" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="CobroDTO_l" parent="CobroDTO" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="170" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="CobroDTO_m" parent="CobroDTO" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ getters y setters&lt;/div&gt;" vertex="1">
+          <mxGeometry height="24" width="170" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="Convertidor" parent="subDto" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Convertidor «negocio»" vertex="1">
+          <mxGeometry height="114" width="310" x="1270" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Convertidor_a" parent="Convertidor" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;(clase utilitaria del módulo negocio)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="24" width="310" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Convertidor_l" parent="Convertidor" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="310" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Convertidor_m" parent="Convertidor" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ aDTO(entidad): …DTO&lt;/div&gt;&lt;div&gt;+ aEntidad(dto): entidad&lt;/div&gt;&lt;div&gt;  (una versión por cada entidad)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="56" width="310" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="as1" edge="1" parent="1" source="Veterinario" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.15;entryY=0;entryDx=0;entryDy=0;" target="Cita">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="as1o" connectable="0" parent="as1" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;fontSize=11;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <mxPoint x="6" y="2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="as1d" connectable="0" parent="as1" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;fontSize=11;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry">
+            <mxPoint x="6" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="as2" edge="1" parent="1" source="Cliente" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.85;entryY=0;entryDx=0;entryDy=0;" target="Cita">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="as2o" connectable="0" parent="as2" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;fontSize=11;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <mxPoint x="6" y="2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="as2d" connectable="0" parent="as2" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;fontSize=11;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry">
+            <mxPoint x="6" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="as3" edge="1" parent="1" source="Cliente" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;" target="Mascota">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="as3o" connectable="0" parent="as3" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;fontSize=11;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <mxPoint x="4" y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="as3d" connectable="0" parent="as3" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;fontSize=11;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry">
+            <mxPoint x="-30" y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="as4" edge="1" parent="1" source="Mascota" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="Cita">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="as4o" connectable="0" parent="as4" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;fontSize=11;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <mxPoint x="6" y="2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="as4d" connectable="0" parent="as4" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;fontSize=11;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry">
+            <mxPoint x="4" y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="as5" edge="1" parent="1" source="Mascota" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;" target="Cartilla">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="as5o" connectable="0" parent="as5" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;fontSize=11;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <mxPoint x="4" y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="as5d" connectable="0" parent="as5" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;fontSize=11;" value="1" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry">
+            <mxPoint x="-16" y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="as6" edge="1" parent="1" source="Cartilla" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.7;entryY=0;entryDx=0;entryDy=0;" target="Aplicacion">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="as6o" connectable="0" parent="as6" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;fontSize=11;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <mxPoint x="6" y="2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="as6d" connectable="0" parent="as6" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;fontSize=11;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry">
+            <mxPoint x="6" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="as7" edge="1" parent="1" source="Vacuna" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="Aplicacion">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="as7o" connectable="0" parent="as7" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;fontSize=11;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <mxPoint x="6" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="as7d" connectable="0" parent="as7" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;fontSize=11;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry">
+            <mxPoint x="6" y="2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="as8" edge="1" parent="1" source="Cita" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Pago">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="as8o" connectable="0" parent="as8" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;fontSize=11;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <mxPoint x="6" y="2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="as8d" connectable="0" parent="as8" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;fontSize=11;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry">
+            <mxPoint x="6" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="as9" edge="1" parent="1" source="Aplicacion" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=0;exitY=0.85;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="Pago">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="840" y="605.7" />
+              <mxPoint x="840" y="957" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="as9o" connectable="0" parent="as9" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;fontSize=11;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <mxPoint x="-20" y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="as9d" connectable="0" parent="as9" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;fontSize=11;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry">
+            <mxPoint x="4" y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
