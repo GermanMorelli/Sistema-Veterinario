@@ -27,5 +27,11 @@
             <artifactId>NegocioDTO</artifactId>
             <version>${project.version}</version>
         </dependency>
+        <!-- Pasarela de pago (Stripe Checkout, solo modo prueba) -->
+        <dependency>
+            <groupId>com.stripe</groupId>
+            <artifactId>stripe-java</artifactId>
+            <version>34.1.0</version>
+        </dependency>
     </dependencies>
 </project>

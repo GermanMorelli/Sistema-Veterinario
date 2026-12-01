@@ -1,12 +1,17 @@
 package com.mycompany.veteritson.negocio;
 
-import com.mycompany.veteritson.entidades.Cliente;
+import dto.ClienteDTO;
 import java.util.List;
 
 public interface IClienteBO {
-    Cliente registrar(Cliente cliente);
-    Cliente actualizar(Cliente cliente);
+
+    ClienteDTO registrar(ClienteDTO cliente);
+
+    ClienteDTO actualizar(ClienteDTO cliente);
+
     void eliminar(int id);
-    Cliente buscarPorId(int id);
-    List<Cliente> listar();
+
+    ClienteDTO buscarPorId(int id);
+
+    List<ClienteDTO> listar();
 }

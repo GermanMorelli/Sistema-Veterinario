@@ -2,6 +2,7 @@ package com.mycompany.veteritson.negocio;
 
 import com.mycompany.veteritson.dao.IClienteDao;
 import com.mycompany.veteritson.entidades.Cliente;
+import dto.ClienteDTO;
 import java.util.List;
 import java.util.Objects;
 
@@ -14,18 +15,20 @@ public class ClienteBO implements IClienteBO {
     }
 
     @Override
-    public Cliente registrar(Cliente cliente) {
+    public ClienteDTO registrar(ClienteDTO datos) {
+        Cliente cliente = Convertidor.aEntidad(datos);
         validarDatos(cliente);
-        return clienteDao.guardar(cliente);
+        return Convertidor.aDTO(clienteDao.guardar(cliente));
     }
 
     @Override
-    public Cliente actualizar(Cliente cliente) {
+    public ClienteDTO actualizar(ClienteDTO datos) {
+        Cliente cliente = Convertidor.aEntidad(datos);
         if (cliente == null || cliente.getIdCliente() <= 0) {
             throw new IllegalArgumentException("El cliente debe tener un ID válido.");
         }
         validarDatos(cliente);
-        return clienteDao.actualizar(cliente);
+        return Convertidor.aDTO(clienteDao.actualizar(cliente));
     }
 
     @Override
@@ -35,14 +38,14 @@ public class ClienteBO implements IClienteBO {
     }
 
     @Override
-    public Cliente buscarPorId(int id) {
+    public ClienteDTO buscarPorId(int id) {
         validarId(id);
-        return clienteDao.buscarPorId(id);
+        return Convertidor.aDTO(clienteDao.buscarPorId(id));
     }
 
     @Override
-    public List<Cliente> listar() {
-        return clienteDao.listar();
+    public List<ClienteDTO> listar() {
+        return clienteDao.listar().stream().map(Convertidor::aDTO).toList();
     }
 
     private void validarDatos(Cliente cliente) {

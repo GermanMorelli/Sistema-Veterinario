@@ -1,19 +1,21 @@
 package com.mycompany.veteritson.negocio;
 
-import com.mycompany.veteritson.entidades.Vacuna;
+import dto.VacunaDTO;
 import java.util.List;
 
+/** Reglas del catálogo de vacunas del almacén. */
 public interface IVacunaBO {
 
-    Vacuna registrar(Vacuna vacuna);
+    VacunaDTO registrar(VacunaDTO vacuna);
 
-    Vacuna actualizar(Vacuna vacuna);
+    VacunaDTO actualizar(VacunaDTO vacuna);
 
     void eliminar(int id);
 
-    Vacuna buscarPorId(int id);
+    VacunaDTO buscarPorId(int id);
 
-    List<Vacuna> listar();
+    List<VacunaDTO> listar();
 
-    List<Vacuna> listarPorCartilla(int idCartilla);
+    /** Busca por nombre comercial, fabricante o registro sanitario; con texto vacío devuelve todo. */
+    List<VacunaDTO> buscar(String texto);
 }

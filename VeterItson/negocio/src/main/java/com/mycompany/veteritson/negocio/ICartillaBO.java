@@ -1,19 +1,19 @@
 package com.mycompany.veteritson.negocio;
 
-import com.mycompany.veteritson.entidades.Cartilla;
+import dto.CartillaDTO;
 import java.util.List;
 
 public interface ICartillaBO {
 
-    Cartilla registrar(Cartilla cartilla);
+    CartillaDTO registrar(CartillaDTO cartilla);
 
-    Cartilla actualizar(Cartilla cartilla);
+    CartillaDTO actualizar(CartillaDTO cartilla);
 
     void eliminar(int id);
 
-    Cartilla buscarPorId(int id);
+    CartillaDTO buscarPorId(int id);
 
-    List<Cartilla> listar();
+    List<CartillaDTO> listar();
 
-    Cartilla buscarPorMascota(int idMascota);
+    CartillaDTO buscarPorMascota(int idMascota);
 }

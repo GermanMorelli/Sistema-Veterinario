@@ -2,6 +2,7 @@ package com.mycompany.veteritson.negocio;
 
 import com.mycompany.veteritson.dao.IMascotaDao;
 import com.mycompany.veteritson.entidades.Mascota;
+import dto.MascotaDTO;
 import java.util.List;
 import java.util.Objects;
 
@@ -14,18 +15,20 @@ public class MascotaBO implements IMascotaBO {
     }
 
     @Override
-    public Mascota registrar(Mascota mascota) {
+    public MascotaDTO registrar(MascotaDTO datos) {
+        Mascota mascota = Convertidor.aEntidad(datos);
         validarDatos(mascota);
-        return mascotaDao.guardar(mascota);
+        return Convertidor.aDTO(mascotaDao.guardar(mascota));
     }
 
     @Override
-    public Mascota actualizar(Mascota mascota) {
+    public MascotaDTO actualizar(MascotaDTO datos) {
+        Mascota mascota = Convertidor.aEntidad(datos);
         if (mascota == null || mascota.getIdMascota() <= 0) {
             throw new IllegalArgumentException("La mascota debe tener un ID válido.");
         }
         validarDatos(mascota);
-        return mascotaDao.actualizar(mascota);
+        return Convertidor.aDTO(mascotaDao.actualizar(mascota));
     }
 
     @Override
@@ -35,14 +38,14 @@ public class MascotaBO implements IMascotaBO {
     }
 
     @Override
-    public Mascota buscarPorId(int id) {
+    public MascotaDTO buscarPorId(int id) {
         validarId(id);
-        return mascotaDao.buscarPorId(id);
+        return Convertidor.aDTO(mascotaDao.buscarPorId(id));
     }
 
     @Override
-    public List<Mascota> listar() {
-        return mascotaDao.listar();
+    public List<MascotaDTO> listar() {
+        return mascotaDao.listar().stream().map(Convertidor::aDTO).toList();
     }
 
     private void validarDatos(Mascota mascota) {
