@@ -25,8 +25,9 @@ import java.util.concurrent.Executors;
  *
  * La clave secreta de prueba (sk_test_...) se toma de:
  * 1. La variable de entorno STRIPE_CLAVE_SECRETA, o
- * 2. El archivo %USERPROFILE%\.veteritson\stripe.properties (stripe.claveSecreta=sk_test_...).
- * Nunca se guarda en el repositorio. Las claves reales (sk_live_) se rechazan.
+ * 2. El archivo %USERPROFILE%\.veteritson\stripe.properties (stripe.claveSecreta=sk_test_...), o
+ * 3. El archivo stripe.properties incluido en el proyecto (negocio/src/main/resources).
+ * Las claves reales (sk_live_) se rechazan.
  *
  * Al terminar de pagar, Stripe redirige a una pequeña página local
  * (http://localhost:puerto/pago/exito) que le dice al usuario que regrese a la app.
@@ -122,6 +123,17 @@ public class PasarelaStripe implements IPasarelaPago {
                 throw new UncheckedIOException("No se pudo leer " + ARCHIVO_CONFIGURACION, e);
             }
             clave = archivo.getProperty("stripe.claveSecreta");
+        }
+        if (clave == null || clave.isBlank()) {
+            try (InputStream entrada = PasarelaStripe.class.getResourceAsStream("/stripe.properties")) {
+                if (entrada != null) {
+                    Properties archivo = new Properties();
+                    archivo.load(entrada);
+                    clave = archivo.getProperty("stripe.claveSecreta");
+                }
+            } catch (IOException e) {
+                throw new UncheckedIOException("No se pudo leer stripe.properties del proyecto", e);
+            }
         }
         clave = clave == null ? "" : clave.trim();
         if (clave.isEmpty()) {
