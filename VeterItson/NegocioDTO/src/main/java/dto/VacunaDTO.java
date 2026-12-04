@@ -1,33 +1,32 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package dto;
 
-import java.time.LocalDate;
-
 /**
+ * Vacuna del catálogo del almacén.
  *
  * @author DANIEL
  */
 public class VacunaDTO {
+
     private int idVacuna;
-    private int idCartilla;
-    private String nombre;
-    private LocalDate fechaAplicacion;
-    private String lote;
-    private String estado;
+    private String nombreComercial;
+    private String fabricante;
+    private String registroSanitario;
+    private String presentacion;
+    private int existencias;
+    private double precio;
 
     public VacunaDTO() {
     }
 
-    public VacunaDTO(int idVacuna, int idCartilla, String nombre, LocalDate fechaAplicacion, String lote, String estado) {
+    public VacunaDTO(int idVacuna, String nombreComercial, String fabricante, String registroSanitario,
+            String presentacion, int existencias, double precio) {
         this.idVacuna = idVacuna;
-        this.idCartilla = idCartilla;
-        this.nombre = nombre;
-        this.fechaAplicacion = fechaAplicacion;
-        this.lote = lote;
-        this.estado = estado;
+        this.nombreComercial = nombreComercial;
+        this.fabricante = fabricante;
+        this.registroSanitario = registroSanitario;
+        this.presentacion = presentacion;
+        this.existencias = existencias;
+        this.precio = precio;
     }
 
     public int getIdVacuna() {
@@ -38,19 +37,51 @@ public class VacunaDTO {
         this.idVacuna = idVacuna;
     }
 
-    public int getIdCartilla() {
-        return idCartilla;
+    public String getNombreComercial() {
+        return nombreComercial;
     }
 
-    public void setIdCartilla(int idCartilla) {
-        this.idCartilla = idCartilla;
+    public void setNombreComercial(String nombreComercial) {
+        this.nombreComercial = nombreComercial;
     }
 
-    public String getNombre() {
-        return nombre;
+    public String getFabricante() {
+        return fabricante;
     }
 
-    public void setNombre(String nombre) {
-        this.nombre = nombre;
-    } 
+    public void setFabricante(String fabricante) {
+        this.fabricante = fabricante;
+    }
+
+    public String getRegistroSanitario() {
+        return registroSanitario;
+    }
+
+    public void setRegistroSanitario(String registroSanitario) {
+        this.registroSanitario = registroSanitario;
+    }
+
+    public String getPresentacion() {
+        return presentacion;
+    }
+
+    public void setPresentacion(String presentacion) {
+        this.presentacion = presentacion;
+    }
+
+    public int getExistencias() {
+        return existencias;
+    }
+
+    public void setExistencias(int existencias) {
+        this.existencias = existencias;
+    }
+
+    public double getPrecio() {
+        return precio;
+    }
+
+    public void setPrecio(double precio) {
+        this.precio = precio;
+    }
 }

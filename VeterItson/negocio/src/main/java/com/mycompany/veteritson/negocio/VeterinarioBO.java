@@ -6,6 +6,7 @@ package com.mycompany.veteritson.negocio;
 
 import com.mycompany.veteritson.dao.IVeterinarioDao;
 import com.mycompany.veteritson.entidades.Veterinario;
+import dto.VeterinarioDTO;
 import java.util.List;
 import java.util.Objects;
 
@@ -19,18 +20,20 @@ public class VeterinarioBO implements IVeterinarioBO {
     }
 
     @Override
-    public Veterinario registrar(Veterinario veterinario) {
+    public VeterinarioDTO registrar(VeterinarioDTO datos) {
+        Veterinario veterinario = Convertidor.aEntidad(datos);
         validarDatos(veterinario);
-        return veterinarioDao.guardar(veterinario);
+        return Convertidor.aDTO(veterinarioDao.guardar(veterinario));
     }
 
     @Override
-    public Veterinario actualizar(Veterinario veterinario) {
+    public VeterinarioDTO actualizar(VeterinarioDTO datos) {
+        Veterinario veterinario = Convertidor.aEntidad(datos);
         if (veterinario == null || veterinario.getIdVeterinario() <= 0) {
             throw new IllegalArgumentException("El veterinario debe tener un ID valido.");
         }
         validarDatos(veterinario);
-        return veterinarioDao.actualizar(veterinario);
+        return Convertidor.aDTO(veterinarioDao.actualizar(veterinario));
     }
 
     @Override
@@ -40,14 +43,14 @@ public class VeterinarioBO implements IVeterinarioBO {
     }
 
     @Override
-    public Veterinario buscarPorId(int id) {
+    public VeterinarioDTO buscarPorId(int id) {
         validarId(id);
-        return veterinarioDao.buscarPorId(id);
+        return Convertidor.aDTO(veterinarioDao.buscarPorId(id));
     }
 
     @Override
-    public List<Veterinario> listar() {
-        return veterinarioDao.listar();
+    public List<VeterinarioDTO> listar() {
+        return veterinarioDao.listar().stream().map(Convertidor::aDTO).toList();
     }
 
     private void validarDatos(Veterinario veterinario) {

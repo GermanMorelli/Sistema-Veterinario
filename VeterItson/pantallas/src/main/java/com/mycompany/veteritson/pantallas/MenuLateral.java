@@ -19,8 +19,11 @@ public class MenuLateral extends VBox {
         getChildren().addAll(
                 logo,
                 opcion("Inicio", Navegador::irAInicio),
-                opcion("Mascotas y Cartilla", () -> Navegador.mostrar(new PantallaListadoMascotas())),
-                opcion("Personal Veterinario", () -> Navegador.mostrar(new PantallaRegistroVeterinario())));
+                opcion("Mascotas y Cartilla", () -> Navegador.ir(PantallaListadoMascotas::new)),
+                opcion("Agendar Cita", () -> Navegador.ir(() -> new PantallaSolicitudCita(null))),
+                opcion("Vacunas", () -> Navegador.ir(PantallaVacunas::new)),
+                opcion("Pagos", () -> Navegador.ir(PantallaPagos::new)),
+                opcion("Personal Veterinario", () -> Navegador.ir(PantallaRegistroVeterinario::new)));
     }
 
     /** Crea un botón del menú que ejecuta la acción indicada. */

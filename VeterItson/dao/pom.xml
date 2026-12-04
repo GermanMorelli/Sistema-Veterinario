@@ -22,5 +22,18 @@
             <artifactId>entidades</artifactId>
             <version>${project.version}</version>
         </dependency>
+        <!-- Implementación de JPA -->
+        <dependency>
+            <groupId>org.hibernate.orm</groupId>
+            <artifactId>hibernate-core</artifactId>
+            <version>7.1.1.Final</version>
+        </dependency>
+        <!-- Driver de MySQL -->
+        <dependency>
+            <groupId>com.mysql</groupId>
+            <artifactId>mysql-connector-j</artifactId>
+            <version>9.4.0</version>
+            <scope>runtime</scope>
+        </dependency>
     </dependencies>
 </project>
